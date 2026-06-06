@@ -1,0 +1,51 @@
+BODY {
+	FONT-FAMILY: "Arial", "Helvetica", "sans-serif", "Tahoma"
+}
+.txtcprg {
+	FONT-SIZE: 10px; PADDING-BOTTOM: 10px; CLIP: rect(auto auto auto auto); COLOR: #d3e9f7; FONT-FAMILY: "Arial", "Helvetica", "sans-serif", "Tahoma"
+}
+TD {
+	FONT-SIZE: 12px
+}
+.txttitle {
+	FONT-WEIGHT: bold; FONT-SIZE: 14px; COLOR: #493118
+}
+.txtsmall {
+	FONT-SIZE: 10px; COLOR: #50788f
+}
+A:link {
+	COLOR: #000099; TEXT-DECORATION: underline
+}
+A:visited {
+	COLOR: #000099; TEXT-DECORATION: underline
+}
+A:hover {
+	COLOR: #50788f; TEXT-DECORATION: underline
+}
+A:active {
+	COLOR: #000099
+}
+.txtareabox {
+	BORDER-RIGHT: #4a3218 1px solid; BORDER-TOP: #4a3218 1px solid; BORDER-LEFT: #4a3218 1px solid; WIDTH: 300px; BORDER-BOTTOM: #4a3218 1px solid; HEIGHT: 100px
+}
+.txtbox {
+	BORDER-RIGHT: #4a3218 1px solid; BORDER-TOP: #4a3218 1px solid; BORDER-LEFT: #4a3218 1px solid; WIDTH: 300px; BORDER-BOTTOM: #4a3218 1px solid
+}
+.tblbox {
+	BORDER-RIGHT: #996633 1px solid; BORDER-TOP: #996633 1px solid; BORDER-LEFT: #996633 1px solid; BORDER-BOTTOM: #996633 1px solid
+}
+.txtdesc {
+	FONT-SIZE: 10px
+}
+.tdbar {
+	BACKGROUND-COLOR: #d7af87
+}
+.txtsmalltitle {
+	FONT-WEIGHT: bold; FONT-SIZE: 12px; COLOR: #5e3f1f
+}
+.txtdescmed {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #000099
+}
+.tdbarlight {
+	BACKGROUND-COLOR: #ffffff
+}
